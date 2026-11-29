@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2
+
+Changes:
+
+- Tar, tar.gz and tar.xz archives open as folders.
+- A 7z archive opens as a folder, as a zip does.
+- An archive inside another opens too, of any kind.
+- Password-protected zips and 7z files ask for it.
+- A password is held while open, never saved.
+
 ## 1.0.1
 
 Changes:
