@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.3
+
+Changes:
+
+- Add index support for Find Files.
+- Add support for reordering tabs.
+- Byte size suffix changed to B.
+- Improved UI default column layout.
+- Fix connect button remaining pressed state.
+- Brief view is removed; the list always shows details.
+- Improve Linux update window geometry.
+
 ## 1.0.2
 
 Changes:
